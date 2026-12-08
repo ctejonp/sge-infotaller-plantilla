@@ -36,7 +36,7 @@ Responde debajo de cada pregunta. Sé breve: una o dos líneas bastan.
 
 ## Paso 5. Vistas, acción y menú
 
-9. ¿Qué campos muestra la vista de lista y cuáles el formulario? ¿En qué parte del XML lo has visto?
+9. ¿Qué campos muestra la vista de lista y cuáles el formulario? ¿Qué etiqueta del XML hace que en el formulario aparezcan las etiquetas «Descripción» y «Número de serie» a la izquierda de cada valor?
 
 10. Completa la cadena e indica en cada flecha qué atributo del XML las une:
     menú raíz `InfoTaller` → menú `Equipos` → … → … → vistas.
