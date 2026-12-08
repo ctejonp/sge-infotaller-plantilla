@@ -24,7 +24,7 @@ Responde debajo de cada pregunta. Sé breve: una o dos líneas bastan.
 
 ## Paso 3. La tabla en PostgreSQL
 
-**Captura 2.** La salida de `\d infotaller_equipo`.
+**Captura 2.** Las columnas de `infotaller_equipo` en pgAdmin (pestaña **Columns** de **Properties**).
 
 ![Captura 2](img/act2-2.png)
 
