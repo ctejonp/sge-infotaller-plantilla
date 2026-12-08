@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <!-- Vista de lista -->
+    <record id="infotaller_equipo_view_list" model="ir.ui.view">
+        <field name="name">infotaller.equipo.list</field>
+        <field name="model">infotaller.equipo</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="name"/>
+                <field name="numero_serie"/>
+                <!-- TODO Actividad4: añade las columnas que faltan -->
+            </list>
+        </field>
+    </record>
+
+    <!-- Vista de formulario -->
+    <record id="infotaller_equipo_view_form" model="ir.ui.view">
+        <field name="name">infotaller.equipo.form</field>
+        <field name="model">infotaller.equipo</field>
+        <field name="arch" type="xml">
+            <form>
+                <!-- TODO Actividad4: barra de estado en la cabecera (header) -->
+                <sheet>
+                    <group>
+                        <field name="name"/>
+                        <field name="numero_serie"/>
+                        <!-- TODO Actividad4: organiza los campos en dos grupos -->
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <!-- TODO Actividad5: vista de búsqueda (filtros y agrupaciones) -->
+
+    <!-- Acción de ventana: qué modelo se abre y con qué vistas -->
+    <record id="infotaller_equipo_action" model="ir.actions.act_window">
+        <field name="name">Equipos</field>
+        <field name="res_model">infotaller.equipo</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <!-- Menús: el raíz aparece en la pantalla de aplicaciones -->
+    <menuitem id="infotaller_menu_root" name="InfoTaller" sequence="10"/>
+    <menuitem id="infotaller_menu_equipos" name="Equipos"
+              parent="infotaller_menu_root" action="infotaller_equipo_action" sequence="10"/>
+
+</odoo>
