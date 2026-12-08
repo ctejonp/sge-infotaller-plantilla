@@ -1,6 +1,6 @@
 # Actividad1 · Preparar el entorno de desarrollo
 
-Arrastra cada captura a la carpeta `docs/img` desde el explorador de VS Code y cambia el nombre del fichero en el enlace.
+Copia cada captura a la carpeta docs/img (arrástrala sobre la carpeta en el explorador de VS Code) y cámbiale el nombre para que coincida con su enlace: act1-1.png, act1-2.png… Compruébalo con la vista previa (Ctrl + Mayús + V).
 
 ## Captura 1. Carpeta de desarrollo y ruta de módulos
 
