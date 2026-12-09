@@ -38,7 +38,7 @@ Responde debajo de cada pregunta. Sé breve: una o dos líneas bastan.
 
 9. ¿Qué campos muestra la vista de lista y cuáles el formulario? ¿Qué etiqueta del XML hace que en el formulario aparezcan las etiquetas «Descripción» y «Número de serie» a la izquierda de cada valor?
 
-10. Completa la cadena e indica en cada flecha qué atributo del XML las une:
+10. Completa la cadena e indica en cada flecha qué atributo o campo del XML las une:
     menú raíz `InfoTaller` → menú `Equipos` → … → … → vistas.
 
 ## Paso 6. Lo que falta: los TODO
