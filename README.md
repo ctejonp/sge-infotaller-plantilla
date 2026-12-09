@@ -53,4 +53,4 @@ Módulo de Odoo 18 para registrar los equipos que los clientes dejan en el talle
 - [ ] Actividad4: vistas y permisos
 - [ ] Actividad5: vista de búsqueda
 - [ ] Actividad6: herencia de contactos
-- [ ] Actividad7: campo calculado, pruebas y README
+- [ ] Actividad7: campo calculado, validación, pruebas y README
